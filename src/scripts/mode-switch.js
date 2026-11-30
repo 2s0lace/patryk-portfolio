@@ -72,7 +72,7 @@ const translations = {
       cvFreelanceBulletOne: "Identyfikacje wizualne, branding, okładki muzyczne i materiały e-sportowe: w tym prace z wynikiem 120K+ wyświetleń na YouTube i 10,4K+ na X",
       cvFreelanceBulletTwo: "Audyt komunikacji i strategia wizualna dla placówki edukacyjnej: reklamy, koncepcja logotypu",
       cvFreelanceBulletThree: "digiQUIZ — koncepcja aplikacji edukacyjnej o cyberbezpieczeństwie dla dzieci: UX/UI, art direction oparty na maskotce",
-      cvFreelanceBulletFour: "nAIczyciel.pl — produkt EdTech: koncepcja, UX/UI, integracja AI (Next.js, Supabase, OpenAI API)",
+      cvFreelanceBulletFour: "appearoffline.app — prywatna aplikacja webowa (local-first) i rozszerzenie do przeglądarki do cyfrowego odpoczynku i ograniczania rozpraszaczy: koncepcja, UX/UI, wdrożenie",
       cvTeachingOrg: "Nauczanie języka angielskiego",
       cvTeachingRole: "Lektor / korepetytor",
       cvTeachingPeriod: "2024 — teraz",
@@ -176,7 +176,7 @@ const translations = {
       portfolioRuddyHalloweenType: "kampania · projekt odzieży",
       portfolioCsbType: "identyfikacja · strategia social media",
       portfolioDigiQuizType: "UX/UI · produkt edukacyjny",
-      portfolioNaiczycielType: "UX/UI · EdTech oparty na AI",
+      portfolioAppearOfflineType: "UX/UI · aplikacja webowa i rozszerzenie",
       portfolioWorkInProgress: "W trakcie prac",
       portfolioMorePatryk: "Więcej case studies na Behance",
       statement:
@@ -213,19 +213,21 @@ const translations = {
       cvFreelanceBulletOne: "Identyfikacje wizualne, branding, okładki muzyczne i materiały e-sportowe: w tym prace z wynikiem 120K+ wyświetleń na YouTube i 10,4K+ na X",
       cvFreelanceBulletTwo: "Audyt komunikacji i strategia wizualna dla placówki edukacyjnej: reklamy, koncepcja logotypu",
       cvFreelanceBulletThree: "digiQUIZ — koncepcja aplikacji edukacyjnej o cyberbezpieczeństwie dla dzieci: UX/UI, art direction oparty na maskotce",
-      cvFreelanceBulletFour: "nAIczyciel.pl — produkt EdTech: koncepcja, UX/UI, integracja AI (Next.js, Supabase, OpenAI API)",
+      cvFreelanceBulletFour: "appearoffline.app — prywatna aplikacja webowa (local-first) i rozszerzenie do przeglądarki do cyfrowego odpoczynku i ograniczania rozpraszaczy: koncepcja, UX/UI, wdrożenie",
       cvTeachingOrg: "Nauczanie języka angielskiego",
       cvTeachingRole: "Lektor / korepetytor",
       cvTeachingPeriod: "2024 — teraz",
       cvTeachingBulletOne: "Lektor w szkole językowej, obecnie korepetycje indywidualne i grupowe",
       aboutKicker: "02 / o projekcie",
-      aboutTitle: "Jeśli nie chcesz poznać tej strony mnie, która szuka mistycznego „solace”, przeczytaj to podsumowanie inspirowane AI:",
-      aboutAiJoke: "(żart, zobacz portfolio)",
+      aboutTitle: "Jak możemy Ci dzisiaj pomóc?",
+      aboutAiJoke: "Zapytaj o 2s0lace. W razie czego zmyślę.",
       aboutAiPromptLabel: "Zapytaj o 2s0lace",
       aboutAiPrompt: "kim jezd 2s0lace instegram",
       aboutAiSendLabel: "Wyślij wiadomość",
       aboutAiThinking: "Myślę",
       aboutAiDone: "Gotowe",
+      aboutAiInputTokens: "tokenów wejścia",
+      aboutAiOutputTokens: "tokenów wyjścia",
       aboutAiResponse: "2s0lace to niezależny projekt graficzny i multimedialny. Łączy plakat, motion i atmosferę elektronicznej muzyki w krótkie, osobiste momenty.",
       aboutAiStopMessage: "Przestań marnować zasoby obliczeniowe i sprawdź portfolio!",
       educationKicker: "05 / zaplecze",
@@ -337,7 +339,7 @@ const translations = {
       cvFreelanceBulletOne: "Visual identities, branding, music covers and esports materials, including work with 120K+ YouTube views and 10.4K+ views on X",
       cvFreelanceBulletTwo: "Communication audit and visual strategy for an educational institution: advertising and logo concept",
       cvFreelanceBulletThree: "digiQUIZ — educational cybersecurity app concept for children: UX/UI and mascot-led art direction",
-      cvFreelanceBulletFour: "nAIczyciel.pl — EdTech product: concept, UX/UI and AI integration (Next.js, Supabase, OpenAI API)",
+      cvFreelanceBulletFour: "appearoffline.app — privacy-focused local-first web app and browser extension for disconnecting and blocking digital distractions: concept, UX/UI and build",
       cvTeachingOrg: "English language teaching",
       cvTeachingRole: "Teacher / tutor",
       cvTeachingPeriod: "2024 — present",
@@ -441,7 +443,7 @@ const translations = {
       portfolioRuddyHalloweenType: "campaign · apparel design",
       portfolioCsbType: "brand identity · social strategy",
       portfolioDigiQuizType: "UX/UI · educational product",
-      portfolioNaiczycielType: "UX/UI · AI-powered EdTech",
+      portfolioAppearOfflineType: "UX/UI · local-first web app & extension",
       portfolioWorkInProgress: "Work in progress",
       portfolioMorePatryk: "More case studies on Behance",
       statement:
@@ -478,19 +480,21 @@ const translations = {
       cvFreelanceBulletOne: "Visual identities, branding, music covers and esports materials, including work with 120K+ YouTube views and 10.4K+ views on X",
       cvFreelanceBulletTwo: "Communication audit and visual strategy for an educational institution: advertising and logo concept",
       cvFreelanceBulletThree: "digiQUIZ — educational cybersecurity app concept for children: UX/UI and mascot-led art direction",
-      cvFreelanceBulletFour: "nAIczyciel.pl — EdTech product: concept, UX/UI and AI integration (Next.js, Supabase, OpenAI API)",
+      cvFreelanceBulletFour: "appearoffline.app — privacy-focused local-first web app and browser extension for disconnecting and blocking digital distractions: concept, UX/UI and build",
       cvTeachingOrg: "English language teaching",
       cvTeachingRole: "Teacher / tutor",
       cvTeachingPeriod: "2024 — present",
       cvTeachingBulletOne: "Language school teacher, currently providing individual and group tutoring",
       aboutKicker: "02 / about",
-      aboutTitle: "If you aren't willing to see my side that pursues solace, please read this AI-inspired summary:",
-      aboutAiJoke: "(jk, please see portfolio)",
+      aboutTitle: "How can we help you today?",
+      aboutAiJoke: "Ask about 2s0lace. I'll improvise if I have to.",
       aboutAiPromptLabel: "Ask about 2s0lace",
       aboutAiPrompt: "hoo is 2s0lace instegrem",
       aboutAiSendLabel: "Send message",
       aboutAiThinking: "Thinking",
       aboutAiDone: "Done",
+      aboutAiInputTokens: "input tokens",
+      aboutAiOutputTokens: "output tokens",
       aboutAiResponse: "2s0lace is an independent graphic design and multimedia art project. It combines poster, motion and the atmosphere of electronic music into short, personal moments.",
       aboutAiStopMessage: "Stop wasting compute and check the portfolio!",
       educationKicker: "05 / studies",
@@ -543,6 +547,7 @@ const aiChatThinking = document.querySelector("#ai-chat-thinking");
 const aiChatResponse = document.querySelector("#ai-chat-response");
 const aiChatDiamond = document.querySelector(".ai-chat-diamond");
 const aiChatStatus = document.querySelector("#ai-chat-status");
+const aiChatUsage = document.querySelector("#ai-chat-usage");
 const sectionKeys = [...sectionButtons].map((button) => button.dataset.sectionTarget);
 const sectionLinks = document.querySelectorAll("[data-section-link]");
 const availableSectionsByMode = {
@@ -681,6 +686,7 @@ function resetAiChat() {
   window.clearTimeout(aiThinkingTimeout);
   window.clearTimeout(aiTypingTimeout);
   aiChatOutput?.setAttribute("hidden", "true");
+  aiChatUsage?.setAttribute("hidden", "true");
   aiChatThinking?.removeAttribute("hidden");
   aiChatThinking?.classList.remove("is-done");
   aiChatDiamond?.removeAttribute("hidden");
@@ -698,6 +704,24 @@ let aiTypingTimeout;
 let aiGeneration = 0;
 let aiChatHasGenerated = false;
 
+function showAiUsage() {
+  if (!aiChatUsage || !aiChatResponse) return;
+  const prompt = document.querySelector("#ai-chat-input")?.value || "";
+  // Approximate the visible text only; this demo makes no model API calls.
+  const estimateTokens = (text) => Math.ceil(new TextEncoder().encode(text).length / 3);
+  const inputTokens = estimateTokens(prompt);
+  const outputTokens = estimateTokens(aiChatResponse.textContent);
+  // USD per million tokens, off-peak / peak, checked 2026-11-06:
+  // https://api-docs.deepseek.com/quick_start/pricing/
+  const offPeakCost = (inputTokens * 0.15 + outputTokens * 0.6) / 1_000_000;
+  const peakCost = offPeakCost * 2;
+
+  aiChatUsage.querySelector("[data-ai-input-tokens]").textContent = `~${inputTokens}`;
+  aiChatUsage.querySelector("[data-ai-output-tokens]").textContent = `~${outputTokens}`;
+  aiChatUsage.querySelector("[data-ai-cost]").textContent = `~$${offPeakCost.toFixed(6)}–$${peakCost.toFixed(6)}`;
+  aiChatUsage.removeAttribute("hidden");
+}
+
 function typeAiResponse(tokens, generation, index = 0) {
   if (!aiChatResponse || generation !== aiGeneration) return;
   if (index >= tokens.length) {
@@ -709,6 +733,7 @@ function typeAiResponse(tokens, generation, index = 0) {
     }
     aiChatHasGenerated = true;
     aiChatSend?.removeAttribute("disabled");
+    showAiUsage();
     return;
   }
 
@@ -721,7 +746,10 @@ function typeAiResponse(tokens, generation, index = 0) {
 
 function typeAiStopMessage(tokens, generation, index = 0) {
   if (!aiChatResponse || generation !== aiGeneration) return;
-  if (index >= tokens.length) return;
+  if (index >= tokens.length) {
+    showAiUsage();
+    return;
+  }
 
   aiChatResponse.textContent += tokens[index];
   aiTypingTimeout = window.setTimeout(
@@ -732,6 +760,7 @@ function typeAiStopMessage(tokens, generation, index = 0) {
 
 aiChatSend?.addEventListener("click", () => {
   if (!aiChatOutput || !aiChatThinking || !aiChatResponse) return;
+  aiChatUsage?.setAttribute("hidden", "true");
 
   if (aiChatHasGenerated) {
     aiGeneration += 1;
@@ -774,22 +803,26 @@ aiChatSend?.addEventListener("click", () => {
 });
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-let headlineGhost = null;
-let headlineSwapToken = 0;
+let headlineSwap = null;
 
 function canAnimateHeadline() {
   return !reducedMotion.matches;
 }
 
-function prepareHeadlineSwap(direction) {
-  headlineGhost = null;
+function prepareHeadlineSwap() {
+  const identity = document.querySelector(".hero-identity");
+  // Read the visible positions before cancelling an interrupted transition.
+  const identityRect = identity?.getBoundingClientRect();
+  const buttonRects = new Map(
+    [...sectionButtons]
+      .filter((button) => button.getClientRects().length)
+      .map((button) => [button, button.getBoundingClientRect()]),
+  );
+  headlineSwap?.cleanup();
   if (!canAnimateHeadline()) return;
   const heading = document.querySelector("#hero-title");
   const current = heading?.querySelector("[data-i18n='heroHeadline']");
-  if (!heading || !current) return;
-
-  heading.querySelectorAll(".headline-ghost").forEach((stale) => stale.remove());
-  current.getAnimations().forEach((stale) => stale.cancel());
+  if (!identity || !heading || !current) return;
 
   const ghost = current.cloneNode(true);
   ghost.removeAttribute("data-i18n");
@@ -798,77 +831,128 @@ function prepareHeadlineSwap(direction) {
   heading.appendChild(ghost);
   heading.classList.add("is-swapping");
   current.style.opacity = "0";
-  headlineGhost = ghost;
+
+  const swap = { identity, identityRect, buttonRects, ghost, ghosts: [], incoming: current, animations: [] };
+  swap.cleanup = () => {
+    window.clearTimeout(swap.timeout);
+    swap.animations.forEach((animation) => animation.cancel());
+    ghost.remove();
+    swap.ghosts.forEach((node) => node.remove());
+    if (headlineSwap !== swap) return;
+    current.style.opacity = "";
+    heading.classList.remove("is-swapping");
+    headlineSwap = null;
+  };
+  headlineSwap = swap;
 }
 
 function runHeadlineSwap(direction) {
-  const ghost = headlineGhost;
-  headlineGhost = null;
-  if (!ghost) return;
+  const swap = headlineSwap;
+  if (!swap) return;
+  const { identity, identityRect, buttonRects, ghost, incoming } = swap;
+  const compact = window.matchMedia("(max-width: 1024px)").matches;
+  const shift = (compact ? 24 : 72) * direction;
+  const blur = compact ? 6 : 13;
+  const easing = "cubic-bezier(0.2, 0.7, 0.2, 1)";
+  const timing = { duration: compact ? 400 : 450, easing, fill: "both" };
+  const animate = (element, keyframes) => {
+    swap.animations.push(element.animate(keyframes, timing));
+  };
 
-  const heading = document.querySelector("#hero-title");
-  const incoming = heading?.querySelector("[data-i18n='heroHeadline']");
-  if (!heading || !incoming) {
-    ghost.remove();
-    return;
+  // Keep the old visual position while the new text and mobile menu reflow.
+  const nextIdentityRect = identity.getBoundingClientRect();
+  animate(identity, [
+    { transform: `translate(${identityRect.left - nextIdentityRect.left}px, ${identityRect.top - nextIdentityRect.top}px)` },
+    { transform: "translate(0, 0)" },
+  ]);
+
+  if (compact) {
+    const picker = document.querySelector("#section-picker");
+    const pickerZoom = picker ? parseFloat(getComputedStyle(picker).zoom) || 1 : 1;
+
+    sectionButtons.forEach((button) => {
+      const before = buttonRects.get(button);
+      if (!button.getClientRects().length) {
+        if (!before) return;
+        const style = getComputedStyle(button);
+        const leaving = button.cloneNode(true);
+        leaving.classList.remove("is-locked");
+        leaving.removeAttribute("data-section-target");
+        leaving.removeAttribute("aria-controls");
+        leaving.setAttribute("aria-hidden", "true");
+        leaving.tabIndex = -1;
+        Object.assign(leaving.style, {
+          position: "fixed",
+          left: `${before.left}px`,
+          top: `${before.top}px`,
+          width: `${before.width / pickerZoom}px`,
+          height: `${before.height / pickerZoom}px`,
+          margin: "0",
+          padding: style.padding,
+          gap: style.gap,
+          fontSize: style.fontSize,
+          color: style.color,
+          border: "0",
+          display: "inline-flex",
+          alignItems: "center",
+          justifyContent: style.justifyContent,
+          pointerEvents: "none",
+          transformOrigin: "top left",
+          zIndex: "4",
+        });
+        document.body.appendChild(leaving);
+        swap.ghosts.push(leaving);
+        swap.animations.push(
+          leaving.animate(
+            [
+              { opacity: 1, filter: "blur(0px)", transform: `scale(${pickerZoom}) translateY(0)` },
+              { opacity: 0, filter: "blur(4px)", transform: `scale(${pickerZoom * 0.86}) translateY(-6px)` },
+            ],
+            { duration: 260, easing, fill: "both" },
+          ),
+        );
+        return;
+      }
+
+      const after = button.getBoundingClientRect();
+      // The picker uses CSS zoom; translate() distances use its local pixels.
+      const scale = after.width / parseFloat(getComputedStyle(button).width);
+      animate(button, [
+        {
+          opacity: before ? 1 : 0,
+          transform: before
+            ? `translate(${(before.left - after.left) / scale}px, ${(before.top - after.top) / scale}px)`
+            : "translateY(8px)",
+        },
+        { opacity: 1, transform: "translate(0, 0)" },
+      ]);
+    });
   }
 
-  const token = ++headlineSwapToken;
-  const shift = (window.innerWidth <= 720 ? 36 : 72) * direction;
-  const easing = "cubic-bezier(0.2, 0.7, 0.2, 1)";
+  incoming.style.opacity = "";
+  animate(ghost, [
+    { opacity: 1, filter: "blur(0px)", transform: "translateX(0)" },
+    { opacity: 0, filter: `blur(${blur}px)`, transform: `translateX(${shift}px)` },
+  ]);
+  animate(incoming, [
+    { opacity: 0, filter: `blur(${blur}px)`, transform: `translateX(${-shift}px)` },
+    { opacity: 1, filter: "blur(0px)", transform: "translateX(0)" },
+  ]);
 
-  let done = false;
-  const cleanup = () => {
-    if (done) return;
-    done = true;
-    ghost.remove();
-    // a newer swap may already own the heading; do not clear its state
-    if (token !== headlineSwapToken) return;
-    incoming.style.opacity = "";
-    heading.classList.remove("is-swapping");
-  };
-
-  let started = false;
-  const start = () => {
-    if (started) return;
-    started = true;
-    incoming.style.opacity = "";
-    const timing = { duration: 450, easing, fill: "both" };
-    const departure = ghost.animate(
-      [
-        { opacity: 1, filter: "blur(0px)", transform: "translateX(0)" },
-        { opacity: 0, filter: "blur(13px)", transform: `translateX(${shift}px)` },
-      ],
-      timing,
-    );
-    const entrance = incoming.animate(
-      [
-        { opacity: 0, filter: "blur(13px)", transform: `translateX(${-shift}px)` },
-        { opacity: 1, filter: "blur(0px)", transform: "translateX(0)" },
-      ],
-      { ...timing, fill: "backwards" },
-    );
-    const startTime = document.timeline.currentTime;
-    departure.startTime = startTime;
-    entrance.startTime = startTime;
-    entrance.finished.then(cleanup, cleanup);
-  };
-
-  // rAF gives a clean frame; the timers guarantee start and cleanup still run
-  // if animations are throttled or paused (hidden tab, reduced power mode)
-  requestAnimationFrame(start);
-  window.setTimeout(start, 120);
-  window.setTimeout(cleanup, 900);
+  Promise.allSettled(swap.animations.map((animation) => animation.finished)).then(swap.cleanup);
+  // Also release styles if the browser pauses animations in the background.
+  swap.timeout = window.setTimeout(swap.cleanup, 900);
 }
 
-
-
+reducedMotion.addEventListener("change", () => {
+  if (reducedMotion.matches) headlineSwap?.cleanup();
+});
 
 function setMode(mode) {
   if (!translations[state.locale]?.[mode]) return;
   const isModeChange = state.mode !== mode;
   const direction = mode === "2s0lace" ? 1 : -1;
-  if (isModeChange) prepareHeadlineSwap(direction);
+  if (isModeChange) prepareHeadlineSwap();
   state.mode = mode;
   document.body.dataset.mode = mode;
   document.documentElement.style.setProperty(

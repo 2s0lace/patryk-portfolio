@@ -721,10 +721,27 @@ h1.is-swapping > * {
 }
 
 [data-mode="2s0lace"] #about-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
   max-width: 760px;
   font-size: clamp(24px, 3vw, 42px);
   font-weight: 500;
-  line-height: 1.05;
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+}
+
+.about-ai-mark {
+  display: inline-flex;
+  flex: 0 0 1em;
+  width: 1em;
+  height: 1em;
+  color: var(--accent);
+}
+
+.about-ai-mark svg {
+  width: 100%;
+  height: 100%;
 }
 
 .about-ai-joke {
@@ -1739,11 +1756,12 @@ h1.is-swapping > * {
 
 .ai-chat-send {
   display: inline-flex;
+  width: 38px;
   height: 38px;
   flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  padding: 0 20px;
+  padding: 0;
   border: 0;
   border-radius: 999px;
   background: var(--ink);
@@ -1789,6 +1807,21 @@ h1.is-swapping > * {
   letter-spacing: -0.04em;
   line-height: 1;
   text-transform: uppercase;
+}
+
+.ai-chat-usage {
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: -0.03em;
+  line-height: 1.5;
+}
+
+.ai-chat-usage:not([hidden]) {
+  display: flex;
 }
 
 .ai-chat-diamond {
@@ -2478,9 +2511,8 @@ h1.is-swapping > * {
   }
 
   .ai-chat-send {
+    width: 36px;
     height: 36px;
-    padding: 0 16px;
-    font-size: 10px;
   }
 
   .ai-chat-thinking {
@@ -2618,10 +2650,6 @@ h1.is-swapping > * {
   .topbar.is-away-from-top .control-cluster > .utility-pill {
     opacity: 1;
     scale: 1;
-  }
-
-  .topbar.is-away-from-top .control-cluster > .utility-pill {
-    scale: 0.9;
   }
 }
 

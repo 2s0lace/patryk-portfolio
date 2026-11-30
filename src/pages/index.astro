@@ -101,9 +101,19 @@ const { initialMode = "patryk" } = Astro.props;
       >
         <div class="section-heading">
           <p class="section-kicker" data-i18n="aboutKicker">03 / o mnie</p>
-          <h2 id="about-title" data-i18n="aboutTitle">O mnie.</h2>
+          <h2 id="about-title">
+            <span class="about-ai-mark" data-mode-only="2s0lace" hidden={initialMode !== "2s0lace"}>
+              <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path
+                  d="M20 2C20 13 13 20 2 20C13 20 20 27 20 38C20 27 27 20 38 20C27 20 20 13 20 2Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+            <span data-i18n="aboutTitle">O mnie.</span>
+          </h2>
           <p class="about-ai-joke" data-mode-only="2s0lace" hidden data-i18n="aboutAiJoke">
-            (jk, please see portfolio)
+            Zapytaj o 2s0lace. W razie czego zmyślę.
           </p>
         </div>
 
@@ -131,7 +141,19 @@ const { initialMode = "patryk" } = Astro.props;
               data-i18n-attr="aria-label:aboutAiSendLabel"
               aria-label="Send message"
             >
-              <span data-i18n="common.send">Wyślij</span>
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14m-7-7 7 7-7 7" />
+              </svg>
             </button>
           </div>
 
@@ -145,6 +167,17 @@ const { initialMode = "patryk" } = Astro.props;
                 <span></span><span></span><span></span><span></span>
               </span>
               <span class="ai-chat-shimmer" id="ai-chat-status" data-i18n="aboutAiThinking">Thinking</span>
+            </p>
+            <p class="ai-chat-usage" id="ai-chat-usage" hidden>
+              <span>
+                <span data-ai-input-tokens></span>{" "}
+                <span data-i18n="aboutAiInputTokens">tokenów wejścia</span>
+              </span>
+              <span>
+                <span data-ai-output-tokens></span>{" "}
+                <span data-i18n="aboutAiOutputTokens">tokenów wyjścia</span>
+              </span>
+              <span data-ai-cost></span>
             </p>
           </div>
         </div>
@@ -192,7 +225,7 @@ const { initialMode = "patryk" } = Astro.props;
                 <li data-i18n="cvFreelanceBulletOne">Identyfikacje wizualne, branding, okładki muzyczne i materiały e-sportowe: w tym prace z wynikiem 120K+ wyświetleń na YouTube i 10,4K+ na X</li>
                 <li data-i18n="cvFreelanceBulletTwo">Audyt komunikacji i strategia wizualna dla placówki edukacyjnej: reklamy, koncepcja logotypu</li>
                 <li data-i18n="cvFreelanceBulletThree">digiQUIZ — koncepcja aplikacji edukacyjnej o cyberbezpieczeństwie dla dzieci: UX/UI, art direction oparty na maskotce</li>
-                <li data-i18n="cvFreelanceBulletFour">nAIczyciel.pl — produkt EdTech: koncepcja, UX/UI, integracja AI (Next.js, Supabase, OpenAI API)</li>
+                <li data-i18n="cvFreelanceBulletFour">appearoffline.app — prywatna aplikacja webowa (local-first) i rozszerzenie do przeglądarki do cyfrowego odpoczynku i ograniczania rozpraszaczy: koncepcja, UX/UI, wdrożenie</li>
               </ul>
             </div>
           </article>

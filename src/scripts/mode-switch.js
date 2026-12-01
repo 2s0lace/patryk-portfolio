@@ -59,7 +59,7 @@ const translations = {
       cvExperienceLabel: "obszary",
       cvExperience: "branding · web · creative code",
       cvJmoOrg: "JMO (autoryzowany dystrybutor OPPO Polska)",
-      cvJmoRole: "Graphic & Motion Designer",
+      cvJmoRole: "Graphic & Video Designer",
       cvJmoPeriod: "06.2026 — teraz",
       cvJmoBulletOne: "Projektowanie key visuali, materiałów POSM i banerów e-commerce (Allegro, sklepy partnerskie) dla premier produktowych OPPO na rynek polski",
       cvJmoBulletTwo: "Adaptacja i lokalizacja globalnych materiałów kampanijnych — KV, DTP, assety produktowe",
@@ -72,7 +72,7 @@ const translations = {
       cvFreelanceBulletOne: "Identyfikacje wizualne, branding, okładki muzyczne i materiały e-sportowe: w tym prace z wynikiem 120K+ wyświetleń na YouTube i 10,4K+ na X",
       cvFreelanceBulletTwo: "Audyt komunikacji i strategia wizualna dla placówki edukacyjnej: reklamy, koncepcja logotypu",
       cvFreelanceBulletThree: "digiQUIZ — koncepcja aplikacji edukacyjnej o cyberbezpieczeństwie dla dzieci: UX/UI, art direction oparty na maskotce",
-      cvFreelanceBulletFour: "appearoffline.app — prywatna aplikacja webowa (local-first) i rozszerzenie do przeglądarki do cyfrowego odpoczynku i ograniczania rozpraszaczy: koncepcja, UX/UI, wdrożenie",
+      cvFreelanceBulletFour: "appearoffline.app: aplikacja webowa (local-first) i rozszerzenie do ograniczania rozpraszaczy (koncepcja, UX/UI, wdrożenie)",
       cvTeachingOrg: "Nauczanie języka angielskiego",
       cvTeachingRole: "Lektor / korepetytor",
       cvTeachingPeriod: "2024 — teraz",
@@ -123,7 +123,7 @@ const translations = {
       educationItemTwoPlace: "lic.",
       languagesKicker: "06 / języki",
       languagesTitle: "Języki.",
-      polishLevel: "Native",
+      polishLevel: "Ojczysty",
       englishLevel: "C1",
       englishEvidence: "(UW, 2024 i FCE, 2017)",
       germanLevel: "B1+",
@@ -141,7 +141,7 @@ const translations = {
       stackGraphicFour: "key visuale",
       stackGraphicFive: "identyfikacja marki",
       stackGraphicSix: "typografia",
-      stackUxLabel: "UX/UI · NO-CODE",
+      stackUxLabel: "UX / UI",
       stackUxOne: "Figma",
       stackUxTwo: "wireframing",
       stackUxThree: "user flows",
@@ -158,6 +158,10 @@ const translations = {
       stackAiEight: "Supabase",
       stackAiNine: "Vercel",
       stackAiTen: "prompt design",
+      stackModelsLabel: "CURRENT AI STACK",
+      stackModelOneRole: "main · executor",
+      stackModelTwoRole: "reviewer · QA",
+      stackModelThreeRole: "second executor",
       stackIntro: "Projektuję grafikę i motion od dziecka, głównie pod wpływem emF3lipe i polskich twórców miniaturek na YouTube. W 2013 roku stawiałem pierwsze kroki w GIMP-ie i After Effects. Reszta przyszła naturalnie. Nie wyobrażam sobie, żebym w dalszym życiu nie robił nic kreatywnego.",
       stackResultImageLabel: "grafika YouTube",
       stackResultVideoLabel: "motion video",
@@ -169,7 +173,7 @@ const translations = {
       comparisonCurrentValue: "8,4M i 11,4M wyświetleń",
       comparisonCurrentPlatform: "@ TikTok",
       comparisonTikTokSource: "źródło",
-      workTitle: "Wybrane case studies.",
+      workTitle: "Wybrane projekty.",
       portfolioOppoType: "motion · kampania social media",
       portfolioOppoStat: "8,4M + 11,4M wyświetleń",
       portfolioRuddyNlcType: "kampania · plakat eventowy",
@@ -200,7 +204,7 @@ const translations = {
       cvExperienceLabel: "obszary",
       cvExperience: "motion · identity · objects",
       cvJmoOrg: "JMO (autoryzowany dystrybutor OPPO Polska)",
-      cvJmoRole: "Graphic & Motion Designer",
+      cvJmoRole: "Graphic & Video Designer",
       cvJmoPeriod: "06.2026 — teraz",
       cvJmoBulletOne: "Projektowanie key visuali, materiałów POSM i banerów e-commerce (Allegro, sklepy partnerskie) dla premier produktowych OPPO na rynek polski",
       cvJmoBulletTwo: "Adaptacja i lokalizacja globalnych materiałów kampanijnych — KV, DTP, assety produktowe",
@@ -213,7 +217,7 @@ const translations = {
       cvFreelanceBulletOne: "Identyfikacje wizualne, branding, okładki muzyczne i materiały e-sportowe: w tym prace z wynikiem 120K+ wyświetleń na YouTube i 10,4K+ na X",
       cvFreelanceBulletTwo: "Audyt komunikacji i strategia wizualna dla placówki edukacyjnej: reklamy, koncepcja logotypu",
       cvFreelanceBulletThree: "digiQUIZ — koncepcja aplikacji edukacyjnej o cyberbezpieczeństwie dla dzieci: UX/UI, art direction oparty na maskotce",
-      cvFreelanceBulletFour: "appearoffline.app — prywatna aplikacja webowa (local-first) i rozszerzenie do przeglądarki do cyfrowego odpoczynku i ograniczania rozpraszaczy: koncepcja, UX/UI, wdrożenie",
+      cvFreelanceBulletFour: "appearoffline.app: aplikacja webowa (local-first) i rozszerzenie do ograniczania rozpraszaczy (koncepcja, UX/UI, wdrożenie)",
       cvTeachingOrg: "Nauczanie języka angielskiego",
       cvTeachingRole: "Lektor / korepetytor",
       cvTeachingPeriod: "2024 — teraz",
@@ -240,7 +244,7 @@ const translations = {
       educationItemTwoPlace: "praktyka własna",
       languagesKicker: "06 / języki",
       languagesTitle: "Języki.",
-      polishLevel: "Native",
+      polishLevel: "Ojczysty",
       englishLevel: "C1",
       germanLevel: "B1+",
       portfolioKicker: "01 / portfolio",
@@ -263,7 +267,7 @@ const translations = {
       contactKicker: "03 / kontakt",
       contactTitle: "Porozmawiajmy.",
       contactCopy:
-        "Masz dziwny pomysł albo cyfrowy obiekt w głowie? Napisz.",
+        "Masz dziwny pomysł albo nietypowy projekt wizualny? Napisz.",
     },
   },
   en: {
@@ -300,7 +304,7 @@ const translations = {
       darkTheme: "Dark",
       themeLabel: "Change theme",
       statusLabel: "Availability status",
-      openToWork: "open to work",
+      openToWork: "open to projects",
       workKicker: "01 / selected work",
       topsterTrigger: "topster",
       topsterKicker: "music / grids",
@@ -326,7 +330,7 @@ const translations = {
       cvExperienceLabel: "focus",
       cvExperience: "branding · web · creative code",
       cvJmoOrg: "JMO (authorized OPPO Poland distributor)",
-      cvJmoRole: "Graphic & Motion Designer",
+      cvJmoRole: "Graphic & Video Designer",
       cvJmoPeriod: "06.2026 — present",
       cvJmoBulletOne: "Designing key visuals, POSM materials and e-commerce banners (Allegro, partner stores) for OPPO product launches in Poland",
       cvJmoBulletTwo: "Adapting and localizing global campaign materials — KV, DTP and product assets",
@@ -339,7 +343,7 @@ const translations = {
       cvFreelanceBulletOne: "Visual identities, branding, music covers and esports materials, including work with 120K+ YouTube views and 10.4K+ views on X",
       cvFreelanceBulletTwo: "Communication audit and visual strategy for an educational institution: advertising and logo concept",
       cvFreelanceBulletThree: "digiQUIZ — educational cybersecurity app concept for children: UX/UI and mascot-led art direction",
-      cvFreelanceBulletFour: "appearoffline.app — privacy-focused local-first web app and browser extension for disconnecting and blocking digital distractions: concept, UX/UI and build",
+      cvFreelanceBulletFour: "appearoffline.app: local-first web app and distraction-blocking extension (concept, UX/UI and build)",
       cvTeachingOrg: "English language teaching",
       cvTeachingRole: "Teacher / tutor",
       cvTeachingPeriod: "2024 — present",
@@ -386,7 +390,7 @@ const translations = {
       educationItemOne: "Cybersecurity @ VIZJA University",
       educationItemOnePlace: "BA",
       educationItemTwoMeta: "2021 — present",
-      educationItemTwo: "English philology @ University of Warsaw",
+      educationItemTwo: "English Philology @ University of Warsaw",
       educationItemTwoPlace: "BA",
       languagesKicker: "06 / languages",
       languagesTitle: "Languages.",
@@ -408,7 +412,7 @@ const translations = {
       stackGraphicFour: "key visuals",
       stackGraphicFive: "brand identity",
       stackGraphicSix: "typography",
-      stackUxLabel: "UX/UI · NO-CODE",
+      stackUxLabel: "UX / UI",
       stackUxOne: "Figma",
       stackUxTwo: "wireframing",
       stackUxThree: "user flows",
@@ -425,6 +429,10 @@ const translations = {
       stackAiEight: "Supabase",
       stackAiNine: "Vercel",
       stackAiTen: "prompt design",
+      stackModelsLabel: "CURRENT AI STACK",
+      stackModelOneRole: "main · executor",
+      stackModelTwoRole: "reviewer · QA",
+      stackModelThreeRole: "second executor",
       stackIntro: "I've done graphic/motion design since I was a child, primarily inspired by the likes of emF3lipe and Polish YouTube thumbnail creators. In 2013, I made my first steps in GIMP and After Effects. The rest came naturally. I cannot imagine not doing anything creative further in life.",
       stackResultImageLabel: "YouTube graphic",
       stackResultVideoLabel: "motion video",
@@ -436,7 +444,7 @@ const translations = {
       comparisonCurrentValue: "8.4M and 11.4M views",
       comparisonCurrentPlatform: "@ TikTok",
       comparisonTikTokSource: "source",
-      workTitle: "Selected case studies.",
+      workTitle: "Selected projects.",
       portfolioOppoType: "motion · social campaign",
       portfolioOppoStat: "8.4M + 11.4M views",
       portfolioRuddyNlcType: "campaign · event poster",
@@ -467,7 +475,7 @@ const translations = {
       cvExperienceLabel: "areas",
       cvExperience: "motion · identity · objects",
       cvJmoOrg: "JMO (authorized OPPO Poland distributor)",
-      cvJmoRole: "Graphic & Motion Designer",
+      cvJmoRole: "Graphic & Video Designer",
       cvJmoPeriod: "06.2026 — present",
       cvJmoBulletOne: "Designing key visuals, POSM materials and e-commerce banners (Allegro, partner stores) for OPPO product launches in Poland",
       cvJmoBulletTwo: "Adapting and localizing global campaign materials — KV, DTP and product assets",
@@ -480,7 +488,7 @@ const translations = {
       cvFreelanceBulletOne: "Visual identities, branding, music covers and esports materials, including work with 120K+ YouTube views and 10.4K+ views on X",
       cvFreelanceBulletTwo: "Communication audit and visual strategy for an educational institution: advertising and logo concept",
       cvFreelanceBulletThree: "digiQUIZ — educational cybersecurity app concept for children: UX/UI and mascot-led art direction",
-      cvFreelanceBulletFour: "appearoffline.app — privacy-focused local-first web app and browser extension for disconnecting and blocking digital distractions: concept, UX/UI and build",
+      cvFreelanceBulletFour: "appearoffline.app: local-first web app and distraction-blocking extension (concept, UX/UI and build)",
       cvTeachingOrg: "English language teaching",
       cvTeachingRole: "Teacher / tutor",
       cvTeachingPeriod: "2024 — present",
@@ -632,7 +640,29 @@ function applyTranslations() {
     button.setAttribute("aria-pressed", String(button.dataset.themeTarget === state.theme));
   });
 
-  document.title = translations[state.locale]?.[state.mode]?.title || document.title;
+  updateDocumentMeta();
+}
+
+const sectionTitleKeys = {
+  section6: "common.sectionPortfolio",
+  section2: "common.sectionCv",
+  section3: "common.sectionAbout",
+  stack: "common.sectionStack",
+  section4: "common.sectionEducation",
+  section7: "common.sectionContact",
+};
+
+function updateDocumentMeta() {
+  const brand = state.mode === "2s0lace" ? "2s0lace" : "Patryk";
+  const categoryKey = state.activeSection ? sectionTitleKeys[state.activeSection] : null;
+  const category = categoryKey ? getTranslation(categoryKey) : null;
+  document.title = category ? `${brand} | ${category}` : brand;
+
+  const favicon = document.querySelector("#site-favicon");
+  const nextHref = state.mode === "2s0lace" ? "/favicon-2.svg?v=3" : "/favicon-p.svg?v=3";
+  if (favicon && favicon.getAttribute("href") !== nextHref) {
+    favicon.setAttribute("href", nextHref);
+  }
 }
 
 function applySections() {
@@ -657,6 +687,7 @@ function applySections() {
   });
 
   document.body.classList.toggle("has-open-module", Boolean(state.activeSection));
+  updateDocumentMeta();
 }
 
 let modeToastTimeout;

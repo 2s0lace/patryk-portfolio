@@ -102,14 +102,6 @@ const { initialMode = "patryk" } = Astro.props;
         <div class="section-heading">
           <p class="section-kicker" data-i18n="aboutKicker">03 / o mnie</p>
           <h2 id="about-title">
-            <span class="about-ai-mark" data-mode-only="2s0lace" hidden={initialMode !== "2s0lace"}>
-              <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
-                <path
-                  d="M20 2C20 13 13 20 2 20C13 20 20 27 20 38C20 27 27 20 38 20C27 20 20 13 20 2Z"
-                  fill="currentColor"
-                />
-              </svg>
-            </span>
             <span data-i18n="aboutTitle">O mnie.</span>
           </h2>
           <p class="about-ai-joke" data-mode-only="2s0lace" hidden data-i18n="aboutAiJoke">
@@ -161,24 +153,26 @@ const { initialMode = "patryk" } = Astro.props;
             <p class="ai-chat-response" id="ai-chat-response" data-i18n="aboutAiResponse" hidden>
               2s0lace is an independent graphic design and multimedia art project. It combines poster, motion and the atmosphere of electronic music into short, personal moments.
             </p>
-            <p class="ai-chat-thinking" id="ai-chat-thinking" role="status">
-              <span class="ai-chat-diamond" aria-hidden="true">
-                <span></span><span></span><span></span><span></span>
-                <span></span><span></span><span></span><span></span>
-              </span>
-              <span class="ai-chat-shimmer" id="ai-chat-status" data-i18n="aboutAiThinking">Thinking</span>
-            </p>
-            <p class="ai-chat-usage" id="ai-chat-usage" hidden>
-              <span>
-                <span data-ai-input-tokens></span>{" "}
-                <span data-i18n="aboutAiInputTokens">tokenów wejścia</span>
-              </span>
-              <span>
-                <span data-ai-output-tokens></span>{" "}
-                <span data-i18n="aboutAiOutputTokens">tokenów wyjścia</span>
-              </span>
-              <span data-ai-cost></span>
-            </p>
+            <div class="ai-chat-meta">
+              <p class="ai-chat-thinking" id="ai-chat-thinking" role="status">
+                <span class="ai-chat-diamond" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                </span>
+                <span class="ai-chat-shimmer" id="ai-chat-status" data-i18n="aboutAiThinking">Thinking</span>
+              </p>
+              <p class="ai-chat-usage" id="ai-chat-usage" hidden>
+                <span>
+                  <span data-ai-input-tokens></span>{" "}
+                  <span data-i18n="aboutAiInputTokens">tokenów wejścia</span>
+                </span>
+                <span>
+                  <span data-ai-output-tokens></span>{" "}
+                  <span data-i18n="aboutAiOutputTokens">tokenów wyjścia</span>
+                </span>
+                <span data-ai-cost></span>
+              </p>
+            </div>
           </div>
         </div>
 
@@ -203,7 +197,7 @@ const { initialMode = "patryk" } = Astro.props;
               <p class="cv-entry-period" data-i18n="cvJmoPeriod">06.2026 — teraz</p>
             </div>
             <div class="cv-entry-content">
-              <h3 class="cv-entry-role" data-i18n="cvJmoRole">Graphic & Motion Designer</h3>
+              <h3 class="cv-entry-role" data-i18n="cvJmoRole">Graphic & Video Designer</h3>
               <ul class="cv-bullets">
                 <li data-i18n="cvJmoBulletOne">Projektowanie key visuali, materiałów POSM i banerów e-commerce (Allegro, sklepy partnerskie) dla premier produktowych OPPO na rynek polski</li>
                 <li data-i18n="cvJmoBulletTwo">Adaptacja i lokalizacja globalnych materiałów kampanijnych — KV, DTP, assety produktowe</li>
@@ -225,7 +219,7 @@ const { initialMode = "patryk" } = Astro.props;
                 <li data-i18n="cvFreelanceBulletOne">Identyfikacje wizualne, branding, okładki muzyczne i materiały e-sportowe: w tym prace z wynikiem 120K+ wyświetleń na YouTube i 10,4K+ na X</li>
                 <li data-i18n="cvFreelanceBulletTwo">Audyt komunikacji i strategia wizualna dla placówki edukacyjnej: reklamy, koncepcja logotypu</li>
                 <li data-i18n="cvFreelanceBulletThree">digiQUIZ — koncepcja aplikacji edukacyjnej o cyberbezpieczeństwie dla dzieci: UX/UI, art direction oparty na maskotce</li>
-                <li data-i18n="cvFreelanceBulletFour">appearoffline.app — prywatna aplikacja webowa (local-first) i rozszerzenie do przeglądarki do cyfrowego odpoczynku i ograniczania rozpraszaczy: koncepcja, UX/UI, wdrożenie</li>
+                <li data-i18n="cvFreelanceBulletFour">appearoffline.app: aplikacja webowa (local-first) i rozszerzenie do ograniczania rozpraszaczy (koncepcja, UX/UI, wdrożenie)</li>
               </ul>
             </div>
           </article>
@@ -278,7 +272,7 @@ const { initialMode = "patryk" } = Astro.props;
             </div>
           </div>
           <div class="stack-group">
-            <p class="stack-label" data-i18n="stackUxLabel">UX/UI · NO-CODE</p>
+            <p class="stack-label" data-i18n="stackUxLabel">UX / UI</p>
             <div class="stack-values">
               <span data-i18n="stackUxOne">Figma</span>
               <span data-i18n="stackUxTwo">wireframing</span>
@@ -300,6 +294,23 @@ const { initialMode = "patryk" } = Astro.props;
               <span data-i18n="stackAiEight">Supabase</span>
               <span data-i18n="stackAiNine">Vercel</span>
               <span data-i18n="stackAiTen">prompt design</span>
+            </div>
+          </div>
+          <div class="stack-group stack-group-wide">
+            <p class="stack-label" data-i18n="stackModelsLabel">CURRENT AI STACK</p>
+            <div class="stack-models">
+              <div class="stack-model-card">
+                <span class="stack-model-name">Gemini 4 Neon</span>
+                <span class="stack-model-role" data-i18n="stackModelOneRole">main · executor</span>
+              </div>
+              <div class="stack-model-card">
+                <span class="stack-model-name">ChatGPT 6.2 Astra</span>
+                <span class="stack-model-role" data-i18n="stackModelTwoRole">reviewer · QA</span>
+              </div>
+              <div class="stack-model-card">
+                <span class="stack-model-name">Claude Opus 5.5</span>
+                <span class="stack-model-role" data-i18n="stackModelThreeRole">second executor</span>
+              </div>
             </div>
           </div>
         </div>
@@ -338,7 +349,7 @@ const { initialMode = "patryk" } = Astro.props;
         <div class="language-grid">
           <div class="language-card">
             <span class="language-code">PL</span>
-            <span class="language-level" data-i18n="polishLevel">Native</span>
+            <span class="language-level" data-i18n="polishLevel">Ojczysty</span>
           </div>
           <div class="language-card">
             <span class="language-code">EN</span>

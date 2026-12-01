@@ -104,6 +104,51 @@
   background: color-mix(in srgb, var(--pill) 60%, transparent);
 }
 
+.site-shell .stack-group-wide {
+  grid-column: 1 / -1;
+}
+
+.stack-models {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.stack-model-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  min-height: 60px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--pill) 60%, transparent);
+}
+
+.stack-model-name {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+}
+
+.stack-model-role {
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+@media (max-width: 720px) {
+  .stack-models {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 ::view-transition-old(root) {
   animation: theme-fade-out 650ms ease-in-out both;
 }
@@ -132,15 +177,22 @@
 }
 
 @media (hover: hover) and (pointer: fine) {
+  .topbar .social-links {
+    transition: opacity 180ms ease;
+  }
+
+  .topbar.is-away-from-top .social-links,
   .topbar.is-away-from-top .control-cluster > .mode-switch,
   .topbar.is-away-from-top .control-cluster > .utility-pill {
     opacity: 0.6;
   }
 
-  .topbar.is-away-from-top .control-cluster:hover > .mode-switch,
-  .topbar.is-away-from-top .control-cluster:hover > .utility-pill,
-  .topbar.is-away-from-top .control-cluster:focus-within > .mode-switch,
-  .topbar.is-away-from-top .control-cluster:focus-within > .utility-pill {
+  .topbar.is-away-from-top:hover .social-links,
+  .topbar.is-away-from-top:focus-within .social-links,
+  .topbar.is-away-from-top:hover .control-cluster > .mode-switch,
+  .topbar.is-away-from-top:hover .control-cluster > .utility-pill,
+  .topbar.is-away-from-top:focus-within .control-cluster > .mode-switch,
+  .topbar.is-away-from-top:focus-within .control-cluster > .utility-pill {
     opacity: 1;
   }
 }

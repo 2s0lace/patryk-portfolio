@@ -198,6 +198,7 @@
 }
 
 .landing-stage {
+  --picker-offset: clamp(148px, 26svh, 200px);
   position: relative;
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
@@ -266,6 +267,22 @@ body:not(.has-scrolled-from-start) .site-shell > .footer::before {
   translate: none;
 }
 
+.hero-character {
+  position: absolute;
+  top: calc(100% + 24px);
+  left: 50%;
+  translate: -50% 0;
+  height: calc(var(--picker-offset) - 42px);
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-character img {
+  display: block;
+  width: auto;
+  height: 100%;
+}
+
 .landing-stage .section-picker {
   zoom: 1.15;
   flex-shrink: 0;
@@ -274,7 +291,7 @@ body:not(.has-scrolled-from-start) .site-shell > .footer::before {
 
 .landing-stage #section-picker {
   position: relative;
-  top: calc(200px / 1.15);
+  top: calc(var(--picker-offset) / 1.15);
   grid-row: 2;
   align-self: center;
   justify-self: center;
@@ -332,6 +349,7 @@ body:not(.has-open-module) .footer {
   }
 
   .landing-stage .hero {
+    top: 36px;
     margin-bottom: 36px;
   }
 

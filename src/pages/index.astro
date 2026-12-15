@@ -50,6 +50,10 @@ const { initialMode = "patryk" } = Astro.props;
           <span data-i18n="heroHeadline" data-i18n-ipa>[<span class="ipa-glyph">ˈ</span>patr<span class="ipa-glyph">ɨ</span>k]</span>
         </h1>
         </div>
+        <picture class="hero-character" aria-hidden="true">
+          <source media="(prefers-reduced-motion: reduce)" srcset="/patryk-still.webp" />
+          <img src="/patryk-loop.webp" width="178" height="316" alt="" draggable="false" />
+        </picture>
       </section>
 
       <SectionPicker />

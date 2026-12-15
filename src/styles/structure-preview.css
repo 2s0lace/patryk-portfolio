@@ -198,13 +198,14 @@
 }
 
 .landing-stage {
+  --topbar-height: 101.2px;
   --picker-offset: clamp(148px, 26svh, 200px);
   position: relative;
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
   gap: 0;
-  padding-bottom: 101.2px;
-  min-height: calc(100svh - 101.2px);
+  padding-bottom: var(--topbar-height);
+  min-height: calc(100svh - var(--topbar-height));
 }
 
 .landing-stage::after {
@@ -231,9 +232,6 @@ body:not(.has-scrolled-from-start) .site-shell > .footer::before {
 .landing-stage .hero {
   grid-row: 1;
   align-self: end;
-  margin-bottom: 50px;
-  position: relative;
-  top: 50px;
   flex: 0 0 auto;
   width: 100%;
   display: flex;
@@ -269,10 +267,10 @@ body:not(.has-scrolled-from-start) .site-shell > .footer::before {
 
 .hero-character {
   position: absolute;
-  top: calc(100% + 24px);
-  left: 50%;
-  translate: -50% 0;
-  height: calc(var(--picker-offset) - 42px);
+  /* Anchor to the first screen even when the site shell reaches its max width. */
+  right: calc(50% - 50vw + 12px);
+  bottom: calc(max(12px, env(safe-area-inset-bottom)) + max(0px, 100% - 100svh + var(--topbar-height)));
+  height: min(47svh, 34vw, 460px);
   pointer-events: none;
   user-select: none;
 }
@@ -340,17 +338,12 @@ body:not(.has-open-module) .footer {
 }
 
 @media (max-width: 1024px) {
-  .landing-stage {
-    gap: 0;
+  .hero-character {
+    height: min(42svh, 32vw, 360px);
   }
 
   .landing-stage #section-picker {
     margin-top: 0;
-  }
-
-  .landing-stage .hero {
-    top: 36px;
-    margin-bottom: 36px;
   }
 
   .landing-stage .hero {
@@ -367,11 +360,27 @@ body:not(.has-open-module) .footer {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 800px) {
   .landing-stage {
-    min-height: calc(100svh - 101.2px);
+    --picker-offset: clamp(24px, 6svh, 56px);
   }
 
+  .hero-character {
+    height: min(34svh, 50svh - 134px, 76vw);
+  }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .hero-character {
+    height: min(45svh, 24vw);
+  }
+
+  .landing-stage {
+    --picker-offset: 32px;
+  }
+}
+
+@media (max-width: 720px) {
   .landing-stage .section-picker {
     flex-wrap: wrap;
     gap: 6px 20px;

@@ -50,10 +50,6 @@ const { initialMode = "patryk" } = Astro.props;
           <span data-i18n="heroHeadline" data-i18n-ipa>[<span class="ipa-glyph">ˈ</span>patr<span class="ipa-glyph">ɨ</span>k]</span>
         </h1>
         </div>
-        <picture class="hero-character" aria-hidden="true">
-          <source media="(prefers-reduced-motion: reduce)" srcset="/patryk-still.webp" />
-          <img src="/patryk-loop.webp" width="300" height="530" alt="" draggable="false" />
-        </picture>
       </section>
 
       <SectionPicker />
@@ -113,6 +109,10 @@ const { initialMode = "patryk" } = Astro.props;
           </p>
         </div>
 
+        <picture class="about-character" data-mode-only="patryk" hidden={initialMode !== "patryk"} aria-hidden="true">
+          <source media="(prefers-reduced-motion: reduce)" srcset="/patryk-still.webp" />
+          <img src="/patryk-loop.webp" width="300" height="530" alt="" loading="lazy" draggable="false" />
+        </picture>
         <AboutBio />
         <div class="ai-chat" id="ai-chat" data-mode-only="2s0lace" hidden>
           <div class="ai-chat-form">
